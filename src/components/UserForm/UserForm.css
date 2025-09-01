@@ -1,0 +1,13 @@
+
+#UserForm {
+    display: flex;
+    flex-direction: column;
+    width: 30vw;
+}
+
+input {
+    border-color: white;
+    margin: 1rem;
+    border-radius: .5rem;
+    padding: .5rem;
+}
